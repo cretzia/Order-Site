@@ -1,0 +1,93 @@
+<html>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>websites order</title>
+</head>
+<body>
+    <script src="websites.js"></script>
+    <style>
+     body{
+           background-color: rgb(8, 44, 2);
+           font-family: Arial, Helvetica, sans-serif;
+           margin: 0%;
+           padding: 0%;
+        }
+        button{
+            background: rgb(21, 255, 0);
+            color: black;
+            border: none;
+            border-radius: 8px;
+            font-size: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2 ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); 
+            margin: auto;
+            
+        }
+        button :hover{
+            transform: translateY(-2px);
+            background-color: rgb(24, 104, 4);
+        }
+        button :active{
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        }
+        header{
+            background-color: rgb(117, 117, 5);
+            padding: 85px;
+            flex-direction: row;   
+        
+        }
+        section{
+            background-color: rgb(8, 44, 2);
+            -webkit-text-fill-color: rgb(0, 0, 0);
+            padding: 80.8px;
+            display: flex;
+            flex-direction:column;
+        }  
+        div{
+            background-color: rgb(0, 0, 0);
+            display: inline-block;
+            width: 350px;
+            height: 250px;
+            margin: auto;
+            background-color: rgb(117, 117, 5);
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            -webkit-text-fill-color: white;
+        }
+        .btn{
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: rgb(21, 255, 0);
+            color: black;
+            text-decoration: none;
+            border-radius: 6px;
+            width: 10%;
+        }
+        
+        </style>
+ <header>
+    <h1>WEBSITES</h1>
+</header>
+<form action="orderform" id="orderform">
+<section>
+   <label for="userTitle">instagram id (no@)</label>
+   <input type="text" id="userTitle" placeholder="enter text">
+   <label for="userMessage">describe in detail </label>
+   <textarea id="userMessage" placeholder="Enter text" rows="10"></textarea>
+   <label id="wordcount">max 500 words</label>
+</section>
+<section>
+<a href="other.html" class="btn">back to main</a> <br>
+<a href="thank_you.html" id="submitBtn" class="btn">submit</a>
+</section>
+</form>
+</body>
+</html>
